@@ -1,0 +1,23 @@
+sumber,tujuan,hubungan,bobot_L_per_kWh,status_bobot
+N1,N2,Pengguna mengirim prompt,,
+N2,N3,Prompt diterima platform AI,,
+N3,N4,Platform memproses permintaan,,
+N4,N5,Komputasi dijalankan di data center,,
+N5,N6,Data center perlu pengendalian suhu,,
+N5,N7,Data center butuh listrik,,
+N6,N11,Memakai evaporative cooling,,
+N6,N12,Memakai dry cooling,,
+N6,N13,Memakai direct-to-chip,,
+N6,N14,Memakai immersion cooling,,
+N6,N15,Memakai free cooling,,
+N11,N9,Evaporative memakai air,3.00,Literatur
+N12,N16,Dry cooling membuang panas ke udara,0,Asumsi
+N13,N16,Panas dialirkan ke pembuangan panas,0.30,Asumsi
+N14,N16,Panas dialirkan ke pembuangan panas,,
+N15,N16,Memanfaatkan udara lingkungan,,
+N16,N9,Pembuangan panas tertentu memakai air,,
+N7,N8,Listrik dipasok pembangkit,,
+N8,N10,Pembangkit tertentu memakai air,4.52,Literatur (rata-rata AS)
+N9,N17,Kebutuhan air pendinginan dipenuhi dari sumber air bersih setempat,,
+N10,N17,Kebutuhan air pembangkit dipenuhi dari sumber air bersih setempat,,
+N17,N18,Pengambilan air menambah tekanan pada ketersediaan air bersih,,

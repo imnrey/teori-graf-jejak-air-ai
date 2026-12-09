@@ -1,0 +1,19 @@
+kode,simpul,in_degree,out_degree,total_degree,betweenness,w_in,w_out
+N1,Pengguna AI,0,1,1,0.0,,
+N2,Prompt,1,1,2,16.0,,
+N3,Platform AI,1,1,2,30.0,,
+N4,Proses Komputasi,1,1,2,42.0,,
+N5,Data Center,1,2,3,52.0,,
+N6,Sistem Pendinginan,1,5,6,40.0,,
+N7,Kebutuhan Listrik,1,1,2,15.0,,
+N8,Pembangkit Listrik,1,1,2,13.0,,4.52
+N9,Air untuk Pendinginan,2,1,3,19.0,3.0,
+N10,Air untuk Pembangkitan Energi,1,1,2,9.0,4.52,
+N11,Evaporative Cooling,1,1,2,13.0,,3.0
+N12,Dry Cooling,1,1,2,1.5,,0.0
+N13,Direct-to-Chip Liquid Cooling,1,1,2,1.5,,0.3
+N14,Immersion Cooling,1,1,2,1.5,,
+N15,Free Cooling,1,1,2,1.5,,
+N16,Sistem Pembuangan Panas,4,1,5,12.0,0.3,
+N17,Sumber Air Bersih Setempat,2,1,3,16.0,,
+N18,Tekanan terhadap Ketersediaan Air Bersih,1,0,1,0.0,,

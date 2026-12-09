@@ -1,0 +1,19 @@
+kode,nama,kelompok
+N1,Pengguna AI,umum
+N2,Prompt,umum
+N3,Platform AI,umum
+N4,Proses Komputasi,umum
+N5,Data Center,umum
+N6,Sistem Pendinginan,langsung
+N7,Kebutuhan Listrik,tidak_langsung
+N8,Pembangkit Listrik,tidak_langsung
+N9,Air untuk Pendinginan,langsung
+N10,Air untuk Pembangkitan Energi,tidak_langsung
+N11,Evaporative Cooling,langsung
+N12,Dry Cooling,langsung
+N13,Direct-to-Chip Liquid Cooling,langsung
+N14,Immersion Cooling,langsung
+N15,Free Cooling,langsung
+N16,Sistem Pembuangan Panas,langsung
+N17,Sumber Air Bersih Setempat,dampak
+N18,Tekanan terhadap Ketersediaan Air Bersih,dampak

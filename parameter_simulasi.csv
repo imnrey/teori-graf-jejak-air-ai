@@ -1,0 +1,10 @@
+parameter,nilai,keterangan,status
+pue_dasar,1.3,PUE dasar data center,Asumsi
+ewif_rata_as,4.52,Faktor air tidak langsung listrik rata-rata AS (L/kWh),Literatur (LBNL 2024)
+ewif_hemat_air,1.0,Skenario jaringan listrik hemat air (L/kWh),Asumsi
+wue_evaporative,3.00,Titik tengah rentang 1.99-4.00 L/kWh,Literatur (diolah)
+wue_dry,0,Dry cooling nyaris tanpa air langsung,Asumsi
+wue_direct_to_chip,0.30,WUE armada hyperscale berbasis direct-to-chip,Asumsi
+faktor_pue_evaporative,1.0,Evaporative dipakai sebagai pembanding (PUE dasar),Asumsi
+faktor_pue_dry,1.325,Titik tengah rentang 1.25-1.40 kali,Literatur (diolah)
+faktor_pue_direct_to_chip,0.93,Penurunan PUE sekitar 7%,Literatur
